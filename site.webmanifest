@@ -1,0 +1,9 @@
+{
+  "name": "Dywebs",
+  "short_name": "DYW",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07111f",
+  "theme_color": "#07111f",
+  "description": "Premium web design, SEO, security, and support from Dywebs."
+}

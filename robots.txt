@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ttv5.pages.dev/sitemap.xml
